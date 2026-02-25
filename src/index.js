@@ -6,7 +6,7 @@ import compression from "compression";
 import bcrypt from "bcryptjs";
 import {json,urlencoded} from "express";
 import routes from "./routes/index.js";
-import db from "./config/database.js";
+import db from "./config/db/index.js";
 
 config();
 
